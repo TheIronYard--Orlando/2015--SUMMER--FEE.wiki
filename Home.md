@@ -4,7 +4,7 @@ This is [a wiki](http://en.wikipedia.org/wiki/Wiki), essentially a set of connec
 
 ### About Assignments
 
-Each assignment will be delivered as a directory in this repo (not the wiki) that contains a `README.md` file; for example, [the pre-class assignment: 00 -- Brace Yourself](/00--Brace-Yourself/README.md). This file will contain all the instructions for the assignment, a list of the minimal requirements, and a list of deliverables. If your work doesn't match the requirements or expected deliverables, it will be rejected. Over time, the assignments will provide fewere and fewer explicit instructions, expecting you to become familiar with the process. Similarly, the requirements and deliverables will be enforced more strictly.
+Each assignment will be delivered as a directory in this repo (not the wiki) that contains a `README.md` file; for example, [the pre-class assignment: 00 -- Brace Yourself](../00--Brace-Yourself/README.md). This file will contain all the instructions for the assignment, a list of the minimal requirements, and a list of deliverables. If your work doesn't match the requirements or expected deliverables, it will be rejected. Over time, the assignments will provide fewere and fewer explicit instructions, expecting you to become familiar with the process. Similarly, the requirements and deliverables will be enforced more strictly.
 
 These are the bare minimal instructions you should follow for every assignment. Additional instructions or direction may be provided in the assignment file, but always ensure that you follow these steps:
 
