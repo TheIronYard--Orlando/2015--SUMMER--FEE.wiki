@@ -13,7 +13,7 @@ These are the bare minimal instructions you should follow for every assignment. 
     * If a task list (i.e. check boxes) are provided for you in the assignment file, include them as the _description_ of your WIP Issue
     * If _not_ (as in later assignments), create your own; you will be expected to break down larger tasks into smaller ones
     * Estimate the complexity, difficulty, and risk of each _major_ piece of the assignment with T-shirt sizes: Small (S), Medium (M), Large (L), Extra Large (XL)
-* _Check off tasks as you finish to demonstrate progress_; note the progress bar in [the Issues list](https://github.com/TheIronYard--Orlando/FEE--2015--SPRING/issues)
+* _Check off tasks as you finish to demonstrate progress_; note the progress bar in [the Issues list](../issues)
 * Create a new *Work In Progress (WIP) Branch* in your `TIY-Assignments` repository for the assignment
     * Name the branch per the instructions in the assignment; each assignment will list a *WIP Branch*
     * Ensure that you commit _all_ your work into your *WIP Branch* _only_
