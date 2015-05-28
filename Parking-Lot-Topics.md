@@ -15,3 +15,11 @@
 * How do I write tests?
 * When do I use `var`?
 
+
+### Week 4 Parking Lot Topics
+
+ * Setting up grids/columns
+ * Examples of box-sizing/border boxes
+ * HTML forms
+ * Toggling ViewModeSwitch(jQuery)
+
