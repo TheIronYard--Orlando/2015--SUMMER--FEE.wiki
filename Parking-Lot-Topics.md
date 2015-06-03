@@ -22,7 +22,6 @@
  * ~~Depth of Planning - whose plan is it anyways~~
  * Quotes Rotator - CSS Transitions
  * ~~`dist/` & creating a `.gitignore`~~:
-
  * Implementing test in your programming
 
 ```
