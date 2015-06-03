@@ -18,8 +18,4 @@
 
 ### Week 4 Parking Lot Topics
 
- * Setting up grids/columns
- * Examples of box-sizing/border boxes
- * HTML forms
- * Toggling ViewModeSwitch(jQuery)
-
+ * svg tags
