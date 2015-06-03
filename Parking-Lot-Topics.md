@@ -16,11 +16,14 @@
 * When do I use `var`?
 
 
-### Week 4 Parking Lot Topics
+### Week 5 Parking Lot Topics
 
- * What level of blood alcohol content is best for programming?
- * Scope of work - Time estimates
- * Depth of Planning - whose plan is it anyways
+ * ~~Scope of work - Time estimates~~
+ * ~~Depth of Planning - whose plan is it anyways~~
  * Quotes Rotator - CSS Transitions
- * Dist & creating a .gitignore
+ * ~~`dist/` & creating a `.gitignore`~~:
+    ## in .gitignore
+    *
+    .*
+    !.gitignore
  * Implementing test in your programming
