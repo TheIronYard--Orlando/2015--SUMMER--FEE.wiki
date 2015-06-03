@@ -19,3 +19,8 @@
 ### Week 4 Parking Lot Topics
 
  * svg tags
+ * Scope of work - Time estimates
+ * Depth of Planning - whose plan is it anyways
+ * Quotes Rotator - CSS Transitions
+ * Dis & creating a .gitignore
+ * Implementing test in your programming
