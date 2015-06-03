@@ -18,9 +18,9 @@
 
 ### Week 4 Parking Lot Topics
 
- * svg tags
+ * What level of blood alcohol content is best for programming?
  * Scope of work - Time estimates
  * Depth of Planning - whose plan is it anyways
  * Quotes Rotator - CSS Transitions
- * Dis & creating a .gitignore
+ * Dist & creating a .gitignore
  * Implementing test in your programming
