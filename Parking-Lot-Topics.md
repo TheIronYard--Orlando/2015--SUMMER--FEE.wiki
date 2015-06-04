@@ -31,3 +31,8 @@
 !.gitignore
 ```
 
+* How much planning is too much?
+* Designing features without full view reference
+* Mobile first development - best practices?
+* Div soup? Help. Me. STOP!
+* CSS: `display` property
