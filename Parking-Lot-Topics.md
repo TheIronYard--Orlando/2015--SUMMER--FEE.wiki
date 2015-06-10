@@ -36,3 +36,7 @@
 * Mobile first development - best practices?
 * Div soup? Help. Me. STOP!
 * CSS: `display` property
+
+### Week 5 Parking Lot Topics
+
+* npm start error: Unhandled error event Error: Listen EADDRINUSE
