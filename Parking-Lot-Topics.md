@@ -39,4 +39,4 @@
 
 ### Week 5 Parking Lot Topics
 
-* npm start error: Unhandled error event Error: Listen EADDRINUSE
+* ~~npm start error: Unhandled error event Error: Listen EADDRINUSE~~
