@@ -40,3 +40,7 @@
 ### Week 5 Parking Lot Topics
 
 * ~~npm start error: Unhandled error event Error: Listen EADDRINUSE~~
+
+### Week 7 Parking Lot Topics
+
+* YOUTUBE VIDEO JSON - Blocker
